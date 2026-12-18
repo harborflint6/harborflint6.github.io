@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲜活的肉体(西班牙)_西班牙当代艺术摄影摄影展_身体与光影展讯</title>
+<meta name="description" content="鲜活的肉体(西班牙)当代艺术摄影展官方站点，汇集西班牙身体影像创作、展览资讯、艺术家访谈与购票预约，记录光影与身体的对话。">
+<meta name="keywords" content="鲜活的肉体(西班牙),西班牙当代艺术,身体摄影展,西班牙影像艺术,展览预约">
+<link rel="canonical" href="https://www.vivocuerpo-es.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"鲜活的肉体(西班牙)",
+  "url":"https://www.vivocuerpo-es.example/",
+  "logo":"https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60",
+  "description":"鲜活的肉体(西班牙)聚焦西班牙当代身体影像创作与展览，呈现光影、肌肤与情绪之间的对话。",
+  "foundingDate":"2016",
+  "address":{"@type":"PostalAddress","addressLocality":"马德里","addressCountry":"ES"},
+  "sameAs":["https://www.instagram.com/","https://www.youtube.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"鲜活的肉体(西班牙)",
+  "url":"https://www.vivocuerpo-es.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.vivocuerpo-es.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c74;
+  --brand-2:#1a8ea8;
+  --accent:#e08a54;
+  --accent-soft:#fbeadf;
+  --ink:#16242c;
+  --muted:#5b6b74;
+  --line:#dbe5e9;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(15,92,116,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(0.92rem,0.85rem + 0.35vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .25s ease}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,249,250,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .7rem;border-radius:8px;font-size:.92rem;
+  color:var(--ink);font-weight:500;
+}
+.nav a:hover{background:#e6f1f4}
+.tools{display:flex;align-items:center;gap:.5rem}
+.searchbox{
+  display:flex;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.18rem .2rem .18rem .75rem;
+}
+.searchbox input{
+  border:0;background:transparent;font-size:.85rem;width:9.5rem;color:var(--ink);
+  padding:.3rem 0;
+}
+.searchbox input::placeholder{color:#8a9aa3}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.8rem;cursor:pointer;transition:background .25s;
+}
+.searchbox button:hover{background:var(--brand-2)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.4rem .65rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+
+/* HERO */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f5c74 0%,#1a8ea8 55%,#e08a54 140%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.28;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;padding:4.5rem 0 4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.6vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero p.lead{font-size:clamp(.95rem,.9rem + .4vw,1.1rem);color:#eaf5f8;max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.35rem;
+  font-weight:600;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:var(--accent-soft);color:var(--brand);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.75rem}
+.hero-stats b{display:block;font-size:1.25rem;line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#dcebef}
+.hero-card{
+  background:rgba(255,255,255,.95);color:var(--ink);border-radius:18px;padding:1rem;
+  box-shadow:var(--shadow);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .3rem 0;display:flex;justify-content:space-between;gap:.6rem}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);margin:.2rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0}
+.tag{
+  display:inline-block;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--brand);background:#e6f1f4;border-radius:999px;padding:.2rem .7rem;margin-bottom:.5rem;
+}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.about-text p{margin:0 0 1rem;color:#2c3d46}
+.about-text strong{color:var(--brand)}
+.pill-list{list-style:none;margin:1.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.pill-list li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;font-size:.83rem;color:var(--brand);transition:.25s}
+.pill-list li:hover{background:#e6f1f4;border-color:var(--brand-2);transform:translateY(-2px)}
+.about-figure{position:relative}
+.about-figure img{border-radius:18px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.float-note{
+  position:absolute;left:-.8rem;bottom:1.2rem;background:#fff;border-radius:12px;
+  padding:.7rem .9rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.8rem;color:var(--muted);max-width:15rem;
+}
+.float-note b{color:var(--brand);display:block;font-size:.95rem}
+
+/* 图像网格 */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.shot{
+  position:relative;border-radius:var(--radius);overflow:hidden;background:#0f1f26;
+  box-shadow:0 6px 18px rgba(15,92,116,.12);transition:transform .35s ease,box-shadow .35s ease;
+}
+.shot:hover,.shot:focus-within{transform:translateY(-6px) scale(1.01);box-shadow:0 18px 34px rgba(15,92,116,.22)}
+.shot img{aspect-ratio:3/4;object-fit:cover;transition:transform .6s ease,filter .4s ease}
+.shot:hover img{transform:scale(1.06);filter:brightness(1.05)}
+.shot-meta{
+  position:absolute;inset:auto 0 0 0;padding:.9rem 1rem;
+  background:linear-gradient(to top,rgba(9,30,38,.88),rgba(9,30,38,0));
+  color:#fff;font-size:.85rem;
+}
+.shot-meta b{display:block;font-size:.98rem;letter-spacing:.02em}
+.shot-meta span{color:#cfe3e9;font-size:.78rem}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;transition:.3s ease;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--brand-2);box-shadow:var(--shadow)}
+.card .meta{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;gap:.5rem}
+.card h3{margin:0;font-size:1.03rem;line-height:1.5}
+.card p{margin:0;font-size:.9rem;color:#33454e}
+.card .actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f8fa;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--brand);cursor:pointer;transition:.22s;
+}
+.icon-btn:hover{background:#e0eff3;border-color:var(--brand-2)}
+.icon-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.news-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem .9rem;
+  font-size:.84rem;color:var(--ink);cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;color:var(--muted);font-size:.9rem;padding:.8rem 0}
+.empty-tip.show{display:block}
+
+/* 艺术家 */
+.artists{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.artist{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:center;
+  transition:.3s ease;
+}
+.artist:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:var(--brand-2)}
+.artist img{width:96px;height:96px;object-fit:cover;border-radius:50%;filter:saturate(.95)}
+.artist h3{margin:0 0 .2rem;font-size:1rem}
+.artist .role{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.04em;margin-bottom:.35rem;display:block}
+.artist p{margin:0;font-size:.86rem;color:#33454e}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  padding:.1rem .2rem;overflow:hidden;transition:border-color .25s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 6px 16px rgba(15,92,116,.08)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 2.2rem .85rem .95rem;position:relative;
+  font-weight:600;font-size:.96rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .25s;
+}
+.faq details[open] summary::after{content:"–";transform:translateY(-50%) rotate(0deg)}
+.faq details p{margin:0;padding:0 .95rem 1rem;color:#33454e;font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(115deg,#0f5c74,#1a8ea8);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.85rem)}
+.cta p{margin:0 0 1.2rem;color:#dceef3;font-size:.95rem}
+.cta .btn-primary:hover{background:var(--accent);color:#fff}
+.cta-side{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1.1rem;font-size:.88rem;color:#e9f5f8}
+.cta-side dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem}
+.cta-side dt{color:#bfe0e8}
+.cta-side dd{margin:0}
+
+/* 页脚 */
+footer{background:#0d3e4f;color:#cfe3e9;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{font-size:.95rem;color:#fff;margin:0 0 .7rem}
+footer p{font-size:.86rem;margin:0 0 .6rem;color:#b6d2db}
+footer ul{list-style:none;margin:0;padding:0;font-size:.86rem}
+footer li{margin-bottom:.4rem}
+footer a{color:#cfe3e9}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#9fc0ca;
+}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,92,116,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,1.2rem);
+  background:#0d3e4f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.85rem;z-index:90;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:95;background:rgba(9,30,38,.6);
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal-box p{margin:0 0 .8rem;font-size:.9rem;color:#33454e}
+.modal-close{
+  float:right;border:0;background:#eef5f7;color:var(--brand);border-radius:50%;
+  width:30px;height:30px;cursor:pointer;font-size:1rem;line-height:1;transition:.2s;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+.form-row{margin-bottom:.7rem}
+.form-row label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:.25rem}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fbfdfd;
+}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand-2);outline:none;background:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3rem}
+  .hero-card{max-width:24rem;transform:none}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:64px;background:#f7fbfc;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem .8rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem}
+  .searchbox input{width:7.5rem}
+  .hero-stats{grid-template-columns:1fr;max-width:none}
+  .gallery{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .artists{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .cta{padding:1.6rem}
+}
+@media (max-width:480px){
+  .topbar-inner{min-height:58px}
+  .nav{top:58px}
+  .logo{font-size:.95rem}
+  .searchbox{display:none}
+  .artist{grid-template-columns:72px 1fr}
+  .artist img{width:72px;height:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>鲜活的肉体(西班牙)</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">项目理念</a></li>
+        <li><a href="#gallery">影像单元</a></li>
+        <li><a href="#news">展讯动态</a></li>
+        <li><a href="#artists">创作者</a></li>
+        <li><a href="#faq">观展须知</a></li>
+        <li><a href="#visit">预约参观</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <form class="searchbox" id="searchForm" role="search">
+        <label class="sr-only" for="siteSearch">搜索站内资讯</label>
+        <input id="siteSearch" type="search" placeholder="搜索展讯 / 艺术家">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Vivo Cuerpo · Madrid / Barcelona</span>
+        <h1>鲜活的肉体(西班牙)：在光影里听见身体的语言</h1>
+        <p class="lead">鲜活的肉体(西班牙)是一场关于肌肤、呼吸与情绪的影像实践。我们穿行于马德里与巴塞罗那的旧仓库、温室与海岸，用胶片与自然光记录身体最诚实的瞬间，呈现西班牙当代身体影像创作的开放气质。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#visit">预约观展</a>
+          <a class="btn btn-ghost" href="#gallery">浏览影像单元</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>14</b><span>个影像单元</span></div>
+          <div><b>38</b><span>位合作创作者</span></div>
+          <div><b>9</b><span>年持续策展</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=60" alt="鲜活的肉体(西班牙)影像单元中的自然光人体摄影作品，舞者侧身立于窗边">
+        <figcaption><span>本期主视觉 · 窗光系列</span><span>马德里 2026</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">项目理念</span>
+        <h2>把身体当作一种叙述方式</h2>
+        <p>鲜活的肉体(西班牙)不追求完美的轮廓，而是捕捉肌肉在呼吸之间的轻微颤动，记录皮肤如何回应温度、盐分与风。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>“鲜活的肉体”四字，指的是一种仍在生长的状态。西班牙的街巷、阳台和陶砖庭院提供了天然的光线舞台，正午的硬光与黄昏的柔光交替出现，身体在其中被重新辨认。项目自 2016 年在马德里启动，逐年邀请摄影师、舞者、雕塑家与声音艺术家共同进入现场，围绕<strong>身体影像、自然光和情绪表达</strong>展开长期创作。</p>
+          <p>与常规展览不同的是，鲜活的肉体(西班牙)始终把“观看的伦理”放在首位：被拍摄者的意愿、媒介的边界、作品与观众之间的距离，都会被写入每一组影像的档案。因此每件作品旁都附有拍摄手记与创作者自述，让观众看到图像背后的时间、温度与犹疑。</p>
+          <p>在近两年的巡展中，项目从马德里延伸至巴塞罗那、瓦伦西亚与塞维利亚，将老船厂、温室与临海露台改造为临时展场。我们相信，当空间本身也带着潮气与光线时，鲜活的肉体(西班牙)所讨论的“在场感”才真正成立。</p>
+          <ul class="pill-list">
+            <li>自然光影像</li>
+            <li>胶片与湿版</li>
+            <li>舞蹈身体</li>
+            <li>陶瓷与触觉</li>
+            <li>声音现场</li>
+            <li>档案手记</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=60" alt="鲜活的肉体(西班牙)创作现场，摄影师在陶砖庭院中调整自然光下的拍摄角度">
+          <figcaption class="float-note">
+            <b>陶砖庭院现场</b>
+            作品《午后第四十分钟》的拍摄地，光线在每天同一时刻落于模特肩线。
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影像单元</span>
+        <h2>六组正在巡展的影像</h2>
+        <p>每个单元围绕一种身体状态展开，从悬浮、承重到松弛与苏醒，构成鲜活的肉体(西班牙)本轮策展的主线。</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=60" alt="鲜活的肉体(西班牙)影像《悬浮》：模特在温室玻璃顶下伸展手臂，光线穿过透明顶棚">
+          <figcaption class="shot-meta"><b>悬浮 · 温室玻璃顶</b><span>黑白胶片 / 12 幅 / 巴塞罗那</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1502378735452-bc7d86632805?auto=format&fit=crop&w=800&q=60" alt="鲜活的肉体(西班牙)影像《承重》：舞者背影与陶砖墙形成斜线构图，黄昏侧光">
+          <figcaption class="shot-meta"><b>承重 · 陶砖墙</b><span>中画幅 / 9 幅 / 马德里</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?auto=format&fit=crop&w=800&q=60" alt="鲜活的肉体(西班牙)影像《松弛》：人物躺于临海木板，海面反光落在皮肤上">
+          <figcaption class="shot-meta"><b>松弛 · 临海木板</b><span>彩色负片 / 15 幅 / 瓦伦西亚</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=60" alt="鲜活的肉体(西班牙)影像《苏醒》：清晨窗影横过模特侧脸，呈现呼吸节奏">
+          <figcaption class="shot-meta"><b>苏醒 · 清晨窗影</b><span>湿版火棉胶 / 8 幅 / 塞维利亚</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=60" alt="鲜活的肉体(西班牙)影像《共振》：两位舞者的肩部与手臂交叠，昏暗室内一束顶光">
+          <figcaption class="shot-meta"><b>共振 · 旧船厂顶光</b><span>双人舞现场 / 影像装置</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=60" alt="鲜活的肉体(西班牙)影像《触觉》：手部与粗陶表面特写，侧逆光勾出边缘">
+          <figcaption class="shot-meta"><b>触觉 · 粗陶与手</b><span>静物与身体 / 与陶艺家联合创作</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">展讯动态</span>
+        <h2>鲜活的肉体(西班牙)近期资讯</h2>
+        <p>巡展排期、工作坊与影像档案发布的最新消息。可按类别筛选，也可用顶部搜索框快速定位。</p>
+      </div>
+      <div class="news-filter" id="newsFilter" role="tablist" aria-label="资讯分类筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="exhibition" role="tab" aria-selected="false">巡展</button>
+        <button class="chip" data-cat="workshop" role="tab" aria-selected="false">工作坊</button>
+        <button class="chip" data-cat="archive" role="tab" aria-selected="false">档案</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-cat="exhibition" data-title="瓦伦西亚临海露台影像展">
+          <div class="meta"><span>巡展</span><span>2026-11-28</span></div>
+          <h3>瓦伦西亚临海露台影像展启动</h3>
+          <p>《松弛》系列将在瓦伦西亚旧渔市二层露台展出，共十五幅彩色负片，展期覆盖整个冬季。现场保留海风通道，观众可在潮声里看完整组作品。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="86">♡ <span class="num">86</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://www.vivocuerpo-es.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="workshop" data-title="自然光身体肖像工作坊">
+          <div class="meta"><span>工作坊</span><span>2026-11-16</span></div>
+          <h3>自然光身体肖像工作坊开放报名</h3>
+          <p>为期两天的马德里工作坊，由驻地摄影师带领，从测光、沟通到成片整理，完整走一遍鲜活的肉体(西班牙)的创作流程，限十二人参与。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="54">♡ <span class="num">54</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://www.vivocuerpo-es.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="archive" data-title="拍摄手记与模特同意书公开">
+          <div class="meta"><span>档案</span><span>2026-10-30</span></div>
+          <h3>拍摄手记与模特同意书首次公开</h3>
+          <p>项目九年来的每份拍摄手记、光线记录与被拍摄者同意书完成数字化整理，读者可以查看到每幅影像在拍摄当日的气温、云量与沟通要点。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="73">♡ <span class="num">73</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://www.vivocuerpo-es.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="exhibition" data-title="塞维利亚湿版火棉胶单元">
+          <div class="meta"><span>巡展</span><span>2026-10-12</span></div>
+          <h3>塞维利亚湿版火棉胶单元开幕</h3>
+          <p>《苏醒》系列以湿版工艺呈现清晨窗影，八幅原作尺寸一致，按当日光线顺序排列。策展人表示，工艺的缓慢正好与苏醒的节奏相合。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="41">♡ <span class="num">41</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://www.vivocuerpo-es.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="workshop" data-title="身体与声音夜间现场">
+          <div class="meta"><span>工作坊</span><span>2026-09-25</span></div>
+          <h3>身体与声音夜间现场回顾</h3>
+          <p>旧船厂顶光下，两位舞者以肩部交叠回应环境录音，观众环绕而立。现场录音与影像将在下一轮巡展中作为装置一并展出。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="62">♡ <span class="num">62</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://www.vivocuerpo-es.example/#news">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="archive" data-title="巡展九周年影像年鉴">
+          <div class="meta"><span>档案</span><span>2026-09-02</span></div>
+          <h3>巡展九周年影像年鉴发布</h3>
+          <p>年鉴收录九年间的三百余幅作品缩略图、场地平面与光线笔记，并附西班牙四座城市的展场改造图纸，是理解鲜活的肉体(西班牙)的完整入口。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false" data-count="97">♡ <span class="num">97</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://www.vivocuerpo-es.example/#news">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="artists">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">创作者</span>
+        <h2>与鲜活的肉体(西班牙)同行的人</h2>
+        <p>他们来自摄影、舞蹈与陶艺等不同领域，共同点是相信身体本身就是一个可以持续书写的现场。</p>
+      </div>
+      <div class="artists">
+        <article class="artist">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=60" alt="鲜活的肉体(西班牙)驻地摄影师艾琳的肖像">
+          <div>
+            <span class="role">驻地摄影师</span>
+            <h3>艾琳 · 索托</h3>
+            <p>长期使用自然光与中画幅胶片，关注人物在等待中的细微动作。她主理的《承重》单元以陶砖墙的斜线呼应舞者的脊柱。</p>
+          </div>
+        </article>
+        <article class="artist">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=60" alt="鲜活的肉体(西班牙)合作陶艺家马特奥的工作肖像">
+          <div>
+            <span class="role">陶艺与触觉研究</span>
+            <h3>马特奥 · 里韦拉</h3>
+            <p>把粗陶表面的颗粒感带进拍摄现场，让身体与材料在同一束侧逆光里互为参照，作品《触觉》即由他的手与泥坯共同完成。</p>
+          </div>
+        </article>
+        <article class="artist">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=60" alt="鲜活的肉体(西班牙)舞者兼策展人露西亚的肖像">
+          <div>
+            <span class="role">舞者 / 联合策展</span>
+            <h3>露西亚 · 贝尔梅霍</h3>
+            <p>负责现场动作编排与身体状态指导，她认为呼吸的节奏决定影像的可信度，因此在每次拍摄前都会进行长时间的静默热身。</p>
+          </div>
+        </article>
+        <article class="artist">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=60" alt="鲜活的肉体(西班牙)声音艺术家伊戈尔的肖像">
+          <div>
+            <span class="role">声音与现场</span>
+            <h3>伊戈尔 · 阿兰达</h3>
+            <p>以环境录音构建展场的听觉层，从潮声、温室滴水到旧船厂回声，都被编入与影像同步的声轨，让观看变成一次共同呼吸。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观展须知</span>
+        <h2>常见问题</h2>
+        <p>关于购票、拍摄规范与无障碍观展的说明。如仍有疑问，可通过页脚联系方式与我们沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>观展需要提前预约吗？</summary>
+          <p>鲜活的肉体(西班牙)各展场均采用分时段入场，建议提前通过官网预约。现场保留少量余票，但周末与假期通常会在开场前售罄。</p>
+        </details>
+        <details>
+          <summary>展场内可以拍照吗？</summary>
+          <p>影像单元区域允许关闭闪光灯拍摄，湿版火棉胶原件与档案手记区域禁止摄影。所有现场拍摄内容不得用于商业用途，也请避免将其他观众的脸部收入画面。</p>
+        </details>
+        <details>
+          <summary>展览是否适合未成年人观看？</summary>
+          <p>大部分作品为艺术语境下的身体影像，现场设有导览说明与年龄提示；部分单元建议十五岁以上观众在成人陪同下观看，具体情况请以预页面提示为准。</p>
+        </details>
+        <details>
+          <summary>可以申请团体讲解或工作坊名额吗？</summary>
+          <p>欢迎学校、摄影社群与艺术机构申请团体讲解，并可在自然光身体肖像工作坊中预留名额。请在预约表单的备注里写明人数与希望的时间段。</p>
+        </details>
+        <details>
+          <summary>展场改造会影响原作保存吗？</summary>
+          <p>所有巡展场地均按照温湿度要求进行改造，湿版与胶片作品在展示期间配有独立环境记录。旧船厂与温室类场地会加装遮挡与控湿设备，确保作品与观众都处于合适的环境中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="tag" style="background:rgba(255,255,255,.18);color:#fff">预约参观</span>
+          <h2>走进鲜活的肉体(西班牙)的现场</h2>
+          <p>选择你所在的城市与时段，我们会把入场凭证与导览时间发送到你的邮箱。每场限流，请按预约时间到场，迟到三十分钟以上需重新排队。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openBooking" type="button">填写预约信息</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <aside class="cta-side">
+          <dl>
+            <dt>马德里展场</dt><dd>陶砖庭院 · 周二至周日</dd>
+            <dt>巴塞罗那展场</dt><dd>温室玻璃顶 · 周三至周日</dd>
+            <dt>瓦伦西亚展场</dt><dd>旧渔市露台 · 周四至周日</dd>
+            <dt>塞维利亚展场</dt><dd>老宅天井 · 周五至周日</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>鲜活的肉体(西班牙)</h3>
+        <p>一个持续九年的身体影像与现场艺术项目，以自然光、胶片与真实沟通为核心，把西班牙的庭院、温室与海岸变成观看的场所。</p>
+        <p>地址：马德里 · 拉瓦皮埃斯街区 陶砖庭院 12 号</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">项目理念</a></li>
+          <li><a href="#gallery">影像单元</a></li>
+          <li><a href="#news">展讯动态</a></li>
+          <li><a href="#artists">创作者</a></li>
+          <li><a href="#faq">观展须知</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#visit">预约参观</a></li>
+          <li><a href="#news">工作坊报名</a></li>
+          <li><a href="#faq">团体讲解申请</a></li>
+          <li><a href="#about">媒体与档案查询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 鲜活的肉体(西班牙) · 保留所有权利</span>
+      <span>身体影像 / 自然光 / 现场艺术</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeBooking" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="bookingTitle">预约鲜活的肉体(西班牙)现场</h3>
+    <p>填写以下信息，我们会在一个工作日内把入场凭证发送至邮箱。</p>
+    <form id="bookingForm">
+      <div class="form-row">
+        <label for="bName">姓名</label>
+        <input id="bName" name="name" type="text" required placeholder="请输入您的姓名">
+      </div>
+      <div class="form-row">
+        <label for="bCity">展场城市</label>
+        <input id="bCity" name="city" type="text" list="cityList" required placeholder="马德里 / 巴塞罗那 / 瓦伦西亚 / 塞维利亚">
+        <datalist id="cityList">
+          <option value="马德里"></option>
+          <option value="巴塞罗那"></option>
+          <option value="瓦伦西亚"></option>
+          <option value="塞维利亚"></option>
+        </datalist>
+      </div>
+      <div class="form-row">
+        <label for="bMail">联系邮箱</label>
+        <input id="bMail" name="email" type="email" required placeholder="name@example.com">
+      </div>
+      <div class="form-row">
+        <label for="bNote">备注（可选）</label>
+        <textarea id="bNote" name="note" rows="3" placeholder="例如：希望参加自然光身体肖像工作坊"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle'), nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    }
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all', keyword='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all'||card.dataset.cat===currentCat);
+      var keyOk=!keyword||card.textContent.toLowerCase().indexOf(keyword)>-1;
+      var ok=catOk&&keyOk;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('siteSearch');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      document.getElementById('news').scrollIntoView({behavior:'smooth'});
+      showToast(keyword?'已按“'+searchInput.value.trim()+'”筛选展讯':'');
+    }else{
+      showToast('请输入搜索关键词');
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.count,10);
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.firstChild.nodeValue=pressed?'♡ ':'♥ ';
+      num.textContent=pressed?base:base+1;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已收藏该条资讯');
+    });
+  });
+  function copyText(text,cb){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(cb).catch(function(){fallbackCopy(text,cb);});
+    }else{fallbackCopy(text,cb);}
+  }
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta); cb();
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      copyText(btn.dataset.copy,function(){showToast('链接已复制到剪贴板');});
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    var title=document.title;
+    if(navigator.share){
+      navigator.share({title:title,url:url}).catch(function(){});
+    }else{
+      copyText(url,function(){showToast('页面链接已复制，可粘贴分享');});
+    }
+  });
+
+  /* 预约弹窗 */
+  var modal=document.getElementById('bookingModal');
+  document.getElementById('openBooking').addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('bName').focus();
+  });
+  document.getElementById('closeBooking').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') modal.classList.remove('show');
+  });
+  document.getElementById('bookingForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    this.reset();
+    showToast('预约已提交，请留意邮箱通知');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
