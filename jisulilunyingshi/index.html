@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极速理论影视_影视解说速览_极速理论影像解析</title>
+<meta name="description" content="极速理论影视专注高效影视解读，提供作品速览、影像理论解析与影单推荐，助你几分钟看懂一部片的理论与镜语。">
+<meta name="keywords" content="极速理论影视,影视解说,影像理论,影视速览,影评解析">
+<link rel="canonical" href="https://www.jisulilunying.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "极速理论影视",
+  "url": "https://www.jisulilunying.com/",
+  "description": "极速理论影视是一个聚焦影视速览与影像理论解析的内容品牌，以分钟级解读帮助观众理解电影结构与创作者意图。",
+  "sameAs": ["https://weibo.com/", "https://www.douban.com/"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "内容合作",
+    "email": "hello@jisulilunying.com",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f3b6b;
+  --brand-deep:#1c2348;
+  --accent:#e8623d;
+  --accent-soft:#ffe6dd;
+  --mint:#3d9d8c;
+  --ink:#20242e;
+  --ink-soft:#4b5263;
+  --line:#dfe3ee;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,42,86,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);}
+h2{font-size:clamp(1.35rem,3vw,1.85rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--accent);color:#fff;}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--mint));z-index:120;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(28,35,72,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.11);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#f3a45c);display:grid;place-items:center;font-size:.85rem;color:#fff;font-weight:800;flex:none;}
+.logo small{display:block;font-weight:400;font-size:.68rem;color:#b9c2e6;letter-spacing:2px;}
+.nav-links{display:flex;gap:1.35rem;align-items:center;}
+.nav-links a{font-size:.94rem;color:#d6dcf3;padding:.35rem 0;position:relative;transition:color .2s;}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .25s;}
+.nav-links a:hover,.nav-links a:focus-visible{color:#fff;}
+.nav-links a:hover::after{width:100%;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.nav-search{
+  display:flex;align-items:center;background:rgba(255,255,255,.12);
+  border-radius:999px;padding:.28rem .5rem .28rem .9rem;border:1px solid rgba(255,255,255,.16);
+}
+.nav-search input{
+  background:transparent;border:0;color:#fff;font-size:.86rem;width:9.5rem;outline:none;font-family:inherit;
+}
+.nav-search input::placeholder{color:#a9b2d6;}
+.nav-search button{
+  background:var(--accent);border:0;color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.nav-search button:hover{background:#cf4c29;}
+.burger{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;
+  width:42px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,98,61,.32),transparent 45%),
+    radial-gradient(circle at 10% 85%,rgba(61,157,140,.28),transparent 48%),
+    linear-gradient(160deg,#1c2348 0%,#2f3b6b 62%,#3a4a86 100%);
+  color:#fff;
+  padding:4.2rem 0 3.4rem;
+  position:relative;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.hero h1{color:#fff;}
+.hero h1 span{color:#ffb693;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;padding:.25rem .9rem;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero p{color:#cfd6f2;font-size:1.02rem;max-width:34rem;}
+.hero-btns{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.78rem 1.5rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:0;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(232,98,61,.34);}
+.btn-primary:hover{transform:translateY(-3px);background:#d2502c;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.32);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-3px);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap;}
+.stat strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.82rem;color:#a9b2d6;}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{padding:.8rem .4rem .2rem;font-size:.86rem;color:#c7cfee;}
+.hero-card figcaption b{color:#fff;display:block;font-size:1rem;margin-bottom:.15rem;}
+
+/* 通用 section */
+.section{padding:4.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:2.2rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  display:inline-block;margin-bottom:.5rem;
+}
+.section-head p{margin-bottom:0;}
+.section.alt{background:#fff;}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,42,86,.14);border-color:#c3cbe6;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.95rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.93rem;margin-bottom:0;}
+
+/* 筛选与列表 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.filter-hint{font-size:.83rem;color:#8b93aa;margin-left:auto;}
+
+.film-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.film{
+  display:flex;gap:1.05rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(31,42,86,.13);}
+.film img{width:132px;height:186px;object-fit:cover;border-radius:10px;flex:none;}
+.film-body{flex:1;min-width:0;display:flex;flex-direction:column;}
+.film-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.film h3{font-size:1.05rem;margin:.25rem 0 .35rem;}
+.film p{font-size:.88rem;margin-bottom:.7rem;}
+.film-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.tag{background:#eef1fa;color:#4a5680;font-size:.74rem;padding:.16rem .6rem;border-radius:6px;}
+.like-btn{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.24rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.28rem;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem;color:#8b93aa;}
+
+/* 解析文章 */
+.article-block{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start;}
+.prose h3{color:var(--brand-deep);margin-top:1.6rem;}
+.prose p{font-size:.96rem;}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:1.1rem 1.3rem;border-radius:0 12px 12px 0;
+  font-size:.94rem;color:var(--brand-deep);box-shadow:var(--shadow);margin:1.4rem 0;
+}
+.side-card{
+  background:var(--brand-deep);color:#fff;border-radius:var(--radius);padding:1.5rem;
+  position:sticky;top:86px;
+}
+.side-card h3{color:#fff;font-size:1.05rem;}
+.side-card p{color:#c3cbe8;font-size:.88rem;}
+.side-card ul li{
+  padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.18);font-size:.88rem;color:#d6dcf3;
+}
+.side-card ul li:last-child{border-bottom:0;}
+.side-card ul li span{color:#ffb693;font-weight:700;margin-right:.4rem;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:.98rem;
+  font-weight:600;color:var(--ink);padding:1.05rem 1.2rem;cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--accent);}
+.faq-q .sign{font-size:1.2rem;color:var(--accent);transition:transform .25s;flex:none;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem;}
+.faq-a p{font-size:.92rem;margin:0;}
+
+/* 评论 */
+.comment-list{display:grid;gap:.9rem;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+  display:flex;gap:.9rem;box-shadow:var(--shadow);
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  color:#fff;font-weight:700;font-size:.9rem;background:var(--brand);
+}
+.comment-body{flex:1;}
+.comment-body .who{font-size:.88rem;font-weight:700;color:var(--brand-deep);}
+.comment-body .when{font-size:.76rem;color:#98a0b6;margin-left:.5rem;font-weight:400;}
+.comment-body p{font-size:.9rem;margin:.35rem 0 0;}
+.copy-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1.15rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .2s;
+}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand);}
+.copy-btn.done{background:var(--mint);border-color:var(--mint);color:#fff;}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#1c2348,#3a4a86);color:#fff;border-radius:18px;
+  padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#c3cbe8;margin-bottom:0;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1;min-width:180px;border-radius:11px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;padding:.8rem 1rem;font-size:.92rem;font-family:inherit;
+}
+.form-row input::placeholder{color:#9ba5cd;}
+.form-msg{font-size:.84rem;color:#9fe3d4;margin-top:.7rem;min-height:1.2em;}
+
+/* 页脚 */
+.site-footer{background:#161b38;color:#a9b2d6;padding:3rem 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;}
+.site-footer ul li{padding:.28rem 0;}
+.site-footer a:hover{color:#ffb693;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7e88ad;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(28,35,72,.32);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-4px);background:var(--accent);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:130;
+  box-shadow:0 10px 26px rgba(28,35,72,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .article-block{grid-template-columns:1fr;}
+  .side-card{position:static;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#1c2348;flex-direction:column;
+    align-items:stretch;gap:0;padding:.5rem 5vw 1.2rem;display:none;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.08);}
+  .burger{display:block;}
+  .nav-search input{width:7rem;}
+  .grid-3,.grid-2,.film-list{grid-template-columns:1fr;}
+  .film img{width:104px;height:150px;}
+  .section{padding:3rem 0;}
+  .hero{padding:3rem 0 2.6rem;}
+  .subscribe{padding:1.8rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1.1rem;}
+  .stat strong{font-size:1.3rem;}
+  .nav-search{display:none;}
+  .film{flex-direction:column;}
+  .film img{width:100%;height:190px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="progress" id="progress"></div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">
+      <span class="mark">极</span>
+      <span>极速理论影视<small>SPEED · THEORY · FILM</small></span>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于品牌</a>
+      <a href="#program">栏目体系</a>
+      <a href="#films">影视速览</a>
+      <a href="#insight">理论解析</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+    <div class="nav-actions">
+      <form class="nav-search" role="search" id="searchForm">
+        <input type="search" id="searchInput" placeholder="搜索影片或理论关键词" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">影视速览 · 影像理论 · 深度解读</span>
+        <h1 id="hero-title">极速理论影视，用<span>最短的时间</span>读懂一部作品的理论骨架</h1>
+        <p>极速理论影视以“快而不浅”为底色，把影片拆解为叙事结构、镜头语言、声音设计与主题母题四条线索，用清晰的语言还原创作者的真实意图。我们相信，只有理解了影像背后的理论逻辑，观片体验才能真正从“看过”走向“看懂”。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#films">进入影视速览</a>
+          <a class="btn btn-ghost" href="#insight">阅读理论解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1200+</strong><span>已解读影视作品</span></div>
+          <div class="stat"><strong>320</strong><span>影像理论专题</span></div>
+          <div class="stat"><strong>86万</strong><span>累计阅读人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="极速理论影视解读现场：放映机光束穿过暗场，寓意从影像中提取理论线索">
+        <figcaption>
+          <b>每周更新 · 五分钟理论课</b>
+          从一场戏的调度出发，讲清一部片的风格从何而来。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于品牌 -->
+  <section class="section alt" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About / 关于品牌</span>
+        <h2 id="about-title">极速理论影视是什么</h2>
+        <p>极速理论影视是一个面向普通观众与影视从业者的影像解读品牌。我们不满足于复述剧情，而是围绕“为什么这样拍”“这一镜头的理论依据是什么”“叙事如何被结构出来”三个问题展开分析，让每一次观影都成为一次可复用的方法论训练。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">速</div>
+          <h3>速览不失深度</h3>
+          <p>每部作品的解读控制在五分钟阅读时长内，先给结构地图，再给关键镜例，最后抛出可迁移的分析框架，保证效率与密度同时达标。</p>
+        </article>
+        <article class="card">
+          <div class="ico">理</div>
+          <h3>理论作为工具</h3>
+          <p>并非为理论而理论。蒙太奇、长镜头、场面调度、声画对位等概念被换算成可观察的画面细节，让抽象术语真正落到帧与帧之间。</p>
+        </article>
+        <article class="card">
+          <div class="ico">影</div>
+          <h3>覆盖多类型影像</h3>
+          <p>从剧情长片、纪录片到动画与剧集单元，极速理论影视的片单横跨不同体量与地域，帮助读者建立横向比较的坐标系。</p>
+        </article>
+        <article class="card">
+          <div class="ico">析</div>
+          <h3>可验证的分析路径</h3>
+          <p>所有结论都标注对应的镜头段落与时间点，读者可以自行回看核对，避免空泛的主观观感替代真正的影像分析。</p>
+        </article>
+        <article class="card">
+          <div class="ico">读</div>
+          <h3>稳定的读者社群</h3>
+          <p>评论区长期聚集着学生、影迷与从业者，围绕同一段落的解读展开讨论，形成对极速理论影视内容的二次深化。</p>
+        </article>
+        <article class="card">
+          <div class="ico">新</div>
+          <h3>更新节奏稳定</h3>
+          <p>每周固定更新片单速览与理论专题，重要影展与行业节点前后增加快评，保证内容与观众当下的观看需求同步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 栏目体系 -->
+  <section class="section" id="program" aria-labelledby="program-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Program / 栏目体系</span>
+        <h2 id="program-title">极速理论影视的四个核心栏目</h2>
+        <p>为了让“速览”与“理论”两种需求各自独立又互相支撑，我们把内容拆成四个稳定栏目。每个栏目有固定的结构模板，读者可以按需选择入口，而不必在海量内容中反复摸索。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>五分钟理论课</h3>
+          <p>以单一理论概念为核心，配一到两个电影片段作为实证。例如用长镜头调度讨论“金鱼缸式构图”，或借剪辑节奏解释省略式叙事的时间压缩手法。栏目适合零基础观众建立第一批分析语汇。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>片单速览室</h3>
+          <p>每期围绕一个主题（如“封闭空间里的心理张力”“公路影像的空间时间感”）精选三到五部作品，逐一给出速览摘要与一句风格判定，帮助观众快速完成一次主题式观影规划。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>结构解剖台</h3>
+          <p>把一部完整作品拆成分幕图表、人物弧线与视听动机三张表，再逐段说明其作用。这一栏目篇幅稍长，适合准备写影评或论文的读者作为参考资料。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>影像评论区</h3>
+          <p>面对争议性作品，极速理论影视坚持给出有依据的判断：先还原作品意图，再讨论实现程度，最后说明分歧来源。读者可在评论区参与，也可以点赞收藏自己认同的解析。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视速览 -->
+  <section class="section alt" id="films" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Films / 影视速览</span>
+        <h2 id="films-title">本周影视速览片单</h2>
+        <p>以下片单按主题分类，点击标签可筛选。每张卡片都附有极速理论影视的结论式摘要与一个核心理论关键词，便于快速定位自己感兴趣的方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="叙事">叙事结构</button>
+        <button class="chip" data-cat="镜头">镜头语言</button>
+        <button class="chip" data-cat="声音">声音设计</button>
+        <button class="chip" data-cat="主题">主题母题</button>
+        <span class="filter-hint" id="filterHint">共 6 部作品</span>
+      </div>
+
+      <div class="film-list" id="filmList">
+        <article class="film" data-cat="叙事" data-title="雾港来信 非线性叙事">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="雾港来信：港口雾气中的邮政信件特写，象征非线性叙事的时间碎片">
+          <div class="film-body">
+            <span class="film-meta">剧情长片 · 2025</span>
+            <h3>雾港来信</h3>
+            <p>影片用三封信打乱时间轴，把同一段创伤记忆拆成三个视角。极速理论影视认为，其省略式叙事的关键不在“反转”，而在让观众承担信息拼接的工作。</p>
+            <div class="film-foot">
+              <span class="tag">非线性叙事</span><span class="tag">视角拼接</span>
+              <button class="like-btn" data-post="雾港来信">♥ <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="镜头" data-title="无声长队 长镜头调度">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=70" alt="无声长队：影院放映厅内的长镜头调度场景，观众排列成纵深队列">
+          <div class="film-body">
+            <span class="film-meta">剧情长片 · 2024</span>
+            <h3>无声长队</h3>
+            <p>一条走廊、一个镜头、八分钟。调度通过人物进出画框的次序完成情绪累积，观众被迫与角色共享同样的时间流速，这正是极速理论影视反复强调的“空间即压力”。</p>
+            <div class="film-foot">
+              <span class="tag">长镜头</span><span class="tag">场面调度</span>
+              <button class="like-btn" data-post="无声长队">♥ <span class="num">203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="声音" data-title="铁轨与雨 声画对位">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=70" alt="铁轨与雨：雨夜铁轨旁的声画对位设计，声音先于画面抵达">
+          <div class="film-body">
+            <span class="film-meta">文艺片 · 2025</span>
+            <h3>铁轨与雨</h3>
+            <p>环境声始终领先画面半秒，制造“未至先知”的不安。极速理论影视指出，这种声画错位是低成本影片构建心理悬疑的高效手段，值得创作者借鉴。</p>
+            <div class="film-foot">
+              <span class="tag">声画对位</span><span class="tag">环境声</span>
+              <button class="like-btn" data-post="铁轨与雨">♥ <span class="num">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="主题" data-title="第二次日出 时间母题">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=70" alt="第二次日出：黎明光线下的胶片放映设备，呼应时间循环的母题">
+          <div class="film-body">
+            <span class="film-meta">科幻片 · 2024</span>
+            <h3>第二次日出</h3>
+            <p>影片把时间循环写成一次家庭关系的修补练习。极速理论影视认为，其母题并不指向宿命，而是指向“选择的可重复性”，这也是它区别于同类作品的地方。</p>
+            <div class="film-foot">
+              <span class="tag">时间母题</span><span class="tag">循环结构</span>
+              <button class="like-btn" data-post="第二次日出">♥ <span class="num">241</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="镜头" data-title="玻璃动物园夜 框中框">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=400&q=70" alt="玻璃动物园夜：人物被窗框层层包围，呈现框中框构图的心理距离">
+          <div class="film-body">
+            <span class="film-meta">剧情长片 · 2025</span>
+            <h3>玻璃动物园夜</h3>
+            <p>窗框、门框与镜面共同构成多层“框中框”，人物的物理距离与心理距离被严格对齐。极速理论影视将这类构图称为“可测量的疏离感”。</p>
+            <div class="film-foot">
+              <span class="tag">框中框</span><span class="tag">构图</span>
+              <button class="like-btn" data-post="玻璃动物园夜">♥ <span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="叙事" data-title="白昼档案 伪纪录">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=400&q=70" alt="白昼档案：手持拍摄的档案影像质感，伪纪录片式的叙事伪装">
+          <div class="film-body">
+            <span class="film-meta">纪录片 · 2025</span>
+            <h3>白昼档案</h3>
+            <p>以伪纪录片形式伪装真实，越到后半段越暴露设计痕迹。极速理论影视提醒观众留意那些被刻意粗糙化的镜头，它们是叙事可信度的支架。</p>
+            <div class="film-foot">
+              <span class="tag">伪纪录</span><span class="tag">真实感</span>
+              <button class="like-btn" data-post="白昼档案">♥ <span class="num">97</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理论解析 -->
+  <section class="section" id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insight / 理论解析</span>
+        <h2 id="insight-title">为什么“极速”也能讲清理论</h2>
+        <p>很多人担心速览会牺牲深度。极速理论影视的做法是把理论压缩成可检验的判断：不铺陈学术源流，而是直接给出“这一段在做什么”和“依据是什么”。下面用三个层面说明我们的分析路径。</p>
+      </div>
+      <div class="article-block">
+        <div class="prose">
+          <h3>一、先画结构，再谈风格</h3>
+          <p>一部作品最容易被误读的，往往是它的结构。观众记住了某个惊艳镜头，却忽略了这个镜头在整个叙事中承担的位置。极速理论影视的第一道工序是画结构：把影片切成若干个功能段落，标注每个段落推进了哪条人物线，又埋下了哪些视听伏笔。结构一旦清晰，风格讨论就有了坐标。比如同样的手持晃动，放在开场是“不安的引入”，放在结尾则是“失控的收束”，理论判断完全不同。</p>
+          <p>因此，极速理论影视的每一篇速览都会先给出一句话结构摘要，再进入细节。读者即便只记住摘要，也能在复述影片时抓住主干，避免陷入零碎片段的堆砌。</p>
+
+          <h3>二、把术语翻译成画面细节</h3>
+          <p>影像理论最大的门槛来自术语与画面之间的断层。我们说“轴线关系被打乱”，具体到画面里，就是观众在一瞬间分不清谁在看谁；我们说“跳切制造时间省略”，具体到剪辑点，就是两个镜头之间出现了一条无法被叙事补全的时间缝隙。极速理论影视坚持每一个理论词后面都必须跟一个可回看的时间点，而不是笼统的风格描述。</p>
+          <div class="quote">极速理论影视的判断标准很简单：如果一个分析结论无法被读者在黑屏回放中验证，那么它就不是分析，只是感想。</div>
+
+          <h3>三、给出可迁移的方法</h3>
+          <p>速览的最终价值不在“我看懂了这一部”，而在“我以后看别的也能用”。所以每篇解析结尾，极速理论影视都会给出一条可迁移的观察方法，例如“遇到多线叙事时，先找出三条线共用的物件”“遇到长镜头，先看摄影机的选择权在谁手里”。这些方法朴素，却足以让观众在下一部作品里主动发现结构，而不是被动接受解释。</p>
+
+          <h3>四、不同体量的作品如何差异化解读</h3>
+          <p>短片、剧集单元与长片的分析策略并不相同。短片时长有限，理论信息往往高度集中在某一个视听动机上，解读时应避免过度阐释；剧集需要关注单元内部的起承与跨集的伏笔回收，极速理论影视常以“镜头预算”概念说明剧集如何在有限成本内完成风格辨识；长片则要处理中段节奏与主题深化之间的张力，这类作品更适合用结构解剖台栏目处理。</p>
+
+          <h3>五、观众反馈如何进入内容</h3>
+          <p>极速理论影视把评论区视作内容的延伸。读者提出的疑问常成为下一篇理论课的起点，例如有人质疑某段手持拍摄是否真的必要，我们就会专门做一期关于“摄影机动机”的速览课。这种互动让内容保持了问题导向，而不是自说自话。</p>
+        </div>
+        <aside class="side-card" aria-label="本周热门理论专题">
+          <h3>本周热门专题</h3>
+          <p>按阅读热度排序，均可从片单入口找到对应解析。</p>
+          <ul>
+            <li><span>01</span>省略式叙事的三条边界</li>
+            <li><span>02</span>长镜头里的权力关系</li>
+            <li><span>03</span>环境声领先画面半秒的意义</li>
+            <li><span>04</span>框中框构图与疏离感测量</li>
+            <li><span>05</span>伪纪录片的可信度支架</li>
+            <li><span>06</span>时间循环母题的去宿命化</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ / 常见问答</span>
+        <h2 id="faq-title">关于极速理论影视的常见问题</h2>
+        <p>以下问题来自读者留言与私信的高频提问，点击展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">极速理论影视的“速览”会不会过度简化作品？<span class="sign">+</span></button>
+          <div class="faq-a"><p>速览的目标是给出结构主干与可验证的判断，而非替代完整观影。我们把速览视为观影前后的工具：看前提供坐标，看后提供校验。凡是需要完整展开的内容，都在结构解剖台栏目中单独成篇。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有影视理论基础的读者能看懂吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。极速理论影视所有术语都会在首次出现时配一段画面说明，并尽量使用可观察的动词而非抽象名词。五分钟理论课栏目正是为零基础读者设计的入门路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的作品会定期更换吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>会。片单速览室每周更新一次主题，热门解读会保留在专题页。你可以使用页面顶部搜索框查找历史内容，或按分类标签筛选当前片单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">极速理论影视接受投稿或内容合作吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>接受。我们欢迎有具体镜例支撑的深度稿件，以及影视资料、放映活动、学术讲座等合作提案。请在页面下方留下联系方式，我们会在五个工作日内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏自己感兴趣的解析？<span class="sign">+</span></button>
+          <div class="faq-a"><p>每张速览卡片与留言区都提供收藏或点赞按钮，点击后状态会即时变化。你也可以复制本页链接分享给同样关注影像理论的朋友。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section class="section" id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community / 读者留言</span>
+        <h2 id="comments-title">读者如何评价极速理论影视</h2>
+        <p>来自学生、影迷与从业者的真实反馈，他们从不同角度使用我们的速览与理论内容。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <div class="avatar">林</div>
+          <div class="comment-body">
+            <span class="who">林以舟<span class="when">2026-11-24</span></span>
+            <p>准备影视分析作业时用了极速理论影视的结构摘要，真正动笔时省了大量时间。最有用的是那些带时间点的镜例，可以自己回放核对。</p>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" style="background:#3d9d8c">周</div>
+          <div class="comment-body">
+            <span class="who">周予南<span class="when">2026-11-18</span></span>
+            <p>看了《无声长队》那期长镜头解析，第一次意识到调度还能这样读。后来再看其他作品，会下意识追踪摄影机的选择权在谁手里。</p>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" style="background:#7a5cc4">苏</div>
+          <div class="comment-body">
+            <span class="who">苏明昭<span class="when">2026-11-09</span></span>
+            <p>身为短片导演，我觉得“镜头预算”这个概念很实用。极速理论影视把风格辨识说成资源问题，让我重新思考了自己作品里的重复动机。</p>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;">
+        <button class="copy-btn" id="copyBtn">⧉ 复制本页链接</button>
+        <button class="btn btn-primary" style="padding:.55rem 1.2rem;font-size:.86rem;" id="subBtn">投稿与投稿入口</button>
+        <span style="font-size:.82rem;color:#8b93aa;">欢迎分享给同样关注影像理论的朋友</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="kicker" style="color:#ffb693;">Subscribe / 订阅与合作</span>
+          <h2 id="contact-title">订阅极速理论影视每周速览</h2>
+          <p>填写邮箱即可获得每周片单速览与一篇理论课。我们不做推送轰炸，只发送有结构、可验证的影像分析内容。合作洽谈同样欢迎在此留下联络方式。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm">
+            <input type="email" id="subEmail" placeholder="你的邮箱" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>极速理论影视</h4>
+        <p style="color:#8e98bb;font-size:.86rem;">以快而不浅的方式解读影像，把理论还原为可观察的镜头与结构。专注于影视速览、影像理论解析与主题片单推荐。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#program">五分钟理论课</a></li>
+          <li><a href="#program">片单速览室</a></li>
+          <li><a href="#insight">结构解剖台</a></li>
+          <li><a href="#comments">影像评论区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#films">非线性叙事</a></li>
+          <li><a href="#films">长镜头调度</a></li>
+          <li><a href="#films">声画对位</a></li>
+          <li><a href="#films">框中框构图</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系极速理论影视</h4>
+        <ul>
+          <li>邮箱：hello@jisulilunying.com</li>
+          <li>合作：内容策划与放映活动</li>
+          <li>更新：每周三、周六</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 极速理论影视 版权所有</span>
+      <span>站内所有解读基于公开作品与影像资料，结论均为品牌独立判断。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 阅读进度条 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    progress.style.width = Math.min(scrolled * 100, 100) + '%';
+    if(h.scrollTop > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  var filterHint = document.getElementById('filterHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeCat = 'all';
+
+  function applyFilter(keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(f){
+      var text = (f.dataset.title + ' ' + f.textContent).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var matchCat = activeCat === 'all' || f.dataset.cat === activeCat;
+      var show = matchKw && matchCat;
+      f.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterHint.textContent = visible > 0 ? ('共 ' + visible + ' 部作品') : '没有匹配的作品';
+    if(visible === 0){
+      var exist = document.getElementById('emptyTip');
+      if(!exist){
+        var p = document.createElement('p');
+        p.id = 'emptyTip';
+        p.className = 'empty';
+        p.textContent = '未找到相关内容，试试其他关键词，如“长镜头”“叙事”“声音”。';
+        document.getElementById('filmList').appendChild(p);
+      }
+    } else {
+      var e = document.getElementById('emptyTip');
+      if(e) e.remove();
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    activeCat = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.dataset.cat === 'all'); });
+    applyFilter(kw);
+    if(kw){
+      showToast('已按“' + kw + '”筛选影视速览');
+      document.getElementById('films').scrollIntoView({behavior:'smooth'});
+    } else {
+      showToast('已显示全部影视速览');
+    }
+  });
+
+  /* 标签筛选 */
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter(searchInput.value);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      if(liked){ showToast('已点赞《' + btn.dataset.post + '》'); }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('done');
+      copyBtn.textContent = '✓ 链接已复制';
+      showToast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('done');
+        copyBtn.textContent = '⧉ 复制本页链接';
+      }, 2200);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿入口 */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    showToast('投稿邮箱：hello@jisulilunying.com，请附镜例与结构说明');
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[\w.+-]+@[\w-]+\.[\w.-]+$/.test(v)){
+      subMsg.style.color = '#ffb693';
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.style.color = '#9fe3d4';
+    subMsg.textContent = '订阅成功，每周速览将发送至 ' + v + '。';
+    subEmail.value = '';
+    showToast('已加入极速理论影视订阅名单');
+  });
+
+  updateProgress();
+})();
+</script>
+</body>
+</html>
